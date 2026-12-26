@@ -30,9 +30,7 @@ brew "ruby-install"
 brew "tmux"
 # Upgrade all the things
 brew "topgrade"
-# Application uninstaller
-cask "appcleaner"
-# Desktop password and login vault
+# Open source desktop password manager with encrypted vault and autofilling
 cask "bitwarden"
 # E-books management software
 cask "calibre"
@@ -44,8 +42,6 @@ cask "firefox"
 cask "ghostty"
 # Free and open-source image editor
 cask "gimp"
-# Homebrew's official GUI
-cask "homebrew-app"
 # Tool to prevent the system from going into sleep mode
 cask "keepingyouawake"
 # Window manager
@@ -54,26 +50,21 @@ cask "loop"
 cask "maccy"
 # Free and open-source RSS reader
 cask "netnewswire"
-# App to write, plan, collaborate, and get organised
-cask "notion"
 # Utility to uninstall apps and remove leftover files from old/uninstalled apps
 cask "pearcleaner"
 # Client for Proton Drive
 cask "proton-drive"
-# Launcher & command palette
-cask "sol"
-# Text editor for code, markup and prose
-cask "sublime-text"
-# Menu bar manager
-cask "thaw"
 # Unpacks archive files
 cask "the-unarchiver"
+# Application launcher and productivity tool
+cask "tinycast"
 # Open-source BitTorrent client
 cask "transmission"
 # Open-source code editor
 cask "visual-studio-code"
 # Video communication and virtual meeting platform
 cask "zoom"
+mas "Bitwarden 2", id: 1352778147
 mas "iMovie", id: 408981434
 mas "Keynote", id: 409183694
 mas "Kindle", id: 302584613
@@ -84,4 +75,6 @@ mas "TestFlight", id: 899247664
 mas "wBlock", id: 6746388723
 vscode "eliostruyf.vscode-front-matter"
 vscode "github.vscode-github-actions"
+vscode "openai.chatgpt"
+vscode "openai.codex-audio"
 npm "corepack"
